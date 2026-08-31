@@ -1,1 +1,0 @@
-# smartapprove-ai
